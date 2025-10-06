@@ -1,0 +1,25 @@
+10:16:52.835 [main] testCases.TC001_AccountRegistrationTest - providing customer details
+10:16:53.871 [main] testCases.TC001_AccountRegistrationTest - valiating expected message
+10:16:53.907 [main] testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest **** 
+10:16:55.460 [main] testCases.TC002_LoginTest - ***started TC002_LoginTest***
+10:25:04.438 [main] org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Eclipse_Workspace\Opencartv121\test-output\testng-failed.xml
+
+10:25:07.236 [main] testCases.TC002_LoginTest - ***started TC002_LoginTest***
+10:25:08.950 [main] testCases.TC002_LoginTest - ***Finished TC002_LoginTest***
+10:19:47.425 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:19:49.055 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:19:49.091 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:19:59.547 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:19:59.551 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:20:10.191 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:20:10.193 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:20:21.531 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:58:06.236 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:58:08.395 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:58:08.415 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:58:18.903 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:58:18.919 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:58:30.104 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:58:30.119 [main] testCases.TC003_LoginDDT - *** started TC003_LoginDDT ***
+10:58:40.699 [main] testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
